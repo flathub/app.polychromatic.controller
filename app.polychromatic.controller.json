@@ -189,8 +189,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/polychromatic/polychromatic/archive/0e8d5028b27ad47d46cbd4220b4b83bc45a85142.tar.gz",
-                    "sha256": "d3c75f1bd06348d22f4bb5fb05b4f5d005d7800f1d4ca82fd9edef2e6ffabf2b"
+                    "url": "https://github.com/polychromatic/polychromatic/archive/v0.9.9.tar.gz",
+                    "sha256":  "e7bdb55a62827ce6d3252dc6663fdf292d7318926fb03e59c459db051e05a47a"
                 },
                 {
                     "type": "patch",
