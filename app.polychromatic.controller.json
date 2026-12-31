@@ -5,7 +5,7 @@
     "sdk": "org.kde.Sdk",
     "command": "polychromatic-controller",
     "base": "com.riverbankcomputing.PyQt.BaseApp",
-    "base-version": "6.12",
+    "base-version": "6.11",
     "rename-icon": "polychromatic",
     "rename-desktop-file": "polychromatic.desktop",
     "cleanup-commands": [
