@@ -9,12 +9,8 @@ diff --git a/sources/launchers/polychromatic.desktop b/sources/launchers/polychr
 +Actions=devices;effects;
  StartupWMClass=polychromatic-controller
  Keywords=RGB;Razer;Chroma;
- #presets;triggers;
-@@ -64,14 +64,3 @@
- #Name[nl]=Triggers bewerken
- #Icon=/usr/share/polychromatic/img/general/triggers.svg
- #Exec=polychromatic-controller --open triggers
--
+ Keywords[ru]=RGB;Razer;Chroma;OpenRazer;подсветка;освещение;свет;цвет;эффекты;клавиатура;мышь;коврик;периферия;устройства;
+@@ -52,10 +52,0 @@
 -[Desktop Action tray-applet]
 -Name=Tray Applet
 -Name[de]=Tray-Anwendung
